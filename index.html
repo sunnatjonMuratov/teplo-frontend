@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ТЕПЛО — Café, Food & Moments in Tashkent</title>
+  <meta name="description" content="A premium café website concept for ТЕПЛО Tashkent: breakfast, coffee, food, wine, cinema nights and warm moments." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&family=Cormorant+Garamond:ital,wght@1,500;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__logo">ТЕПЛО</div>
+    <div class="steam"><span></span><span></span><span></span></div>
+    <p>кофе · еда · моменты</p>
+  </div>
+
+  <header class="site-header" id="header">
+    <a href="#home" class="brand" aria-label="Teplo home">ТЕПЛО</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#story">Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#corners">Corners</a>
+      <a href="#events">Events</a>
+      <a href="#visit">Visit</a>
+    </nav>
+    <a href="#reserve" class="header-cta">Reserve</a>
+  </header>
+
+  <main id="home">
+    <section class="hero menu-paper" aria-labelledby="hero-title">
+      <div class="hero__photo reveal">
+        <img src="assets/menu-in-hand.png" alt="Teplo printed menu held by a guest" />
+        <div class="photo-caption">Inspired by the real ТЕПЛО menu language</div>
+      </div>
+
+      <div class="hero__content reveal">
+        <div class="top-line">
+          <span>Abdulla Qodiriy, 39</span>
+          <span>8:00 — 00:00</span>
+        </div>
+        <h1 id="hero-title">A warm place for every part of your day.</h1>
+        <p class="lead">Breakfasts, coffee, desserts, wine, cinema evenings and tiny moments that make Tashkent feel softer.</p>
+        <div class="hero-actions">
+          <a class="btn btn-dark" href="#reserve">Reserve a table</a>
+          <a class="btn btn-line" href="#menu">Explore menu</a>
+        </div>
+        <div class="hero__signature">fresh daily</div>
+      </div>
+
+      <aside class="hero__note reveal" aria-label="Teplo quick notes">
+        <div class="mini-logo">ТЕПЛО</div>
+        <p>кофе · еда · моменты</p>
+        <div class="mini-icons">
+          <span>☕</span><span>🥐</span><span>🎬</span><span>🍷</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="statement" id="story">
+      <div class="rule"></div>
+      <p class="reveal">Not another restaurant website. A digital version of the printed menu: calm, warm, minimal, editorial — but alive.</p>
+      <div class="rule"></div>
+    </section>
+
+    <section class="day-journey section">
+      <div class="section-title reveal">
+        <span class="kicker">A day at Teplo</span>
+        <h2>Three moods. One place.</h2>
+      </div>
+      <div class="journey-grid">
+        <article class="journey-card reveal">
+          <div class="journey-card__media image-a"></div>
+          <div class="journey-card__body">
+            <span>8:00 — 12:00</span>
+            <h3>Morning begins here</h3>
+            <p>Slow breakfasts, coffee, pancakes, syrniki, shakshuka, and sunlight on the terrace.</p>
+          </div>
+        </article>
+        <article class="journey-card reveal">
+          <div class="journey-card__media image-b"></div>
+          <div class="journey-card__body">
+            <span>12:00 — 18:00</span>
+            <h3>Lunch without rush</h3>
+            <p>Salads, pasta, soups, main dishes, remote work corners, and meetings that feel natural.</p>
+          </div>
+        </article>
+        <article class="journey-card journey-card--dark reveal">
+          <div class="journey-card__media image-c"></div>
+          <div class="journey-card__body">
+            <span>18:00 — 00:00</span>
+            <h3>Evening stays longer</h3>
+            <p>Wine, desserts, cinema nights, conversations, soft light, and a table you do not want to leave.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="menu-showcase section" id="menu">
+      <div class="menu-showcase__intro reveal">
+        <span class="kicker">Menu</span>
+        <h2>Designed like a printed menu. Used like a modern website.</h2>
+        <p>The real Teplo menu has thin rules, muted beige paper, small descriptions, structured columns and quiet illustrations. This website keeps that feeling but adds search, categories, highlights and calls to action.</p>
+      </div>
+
+      <div class="digital-menu menu-paper reveal">
+        <div class="menu-head">
+          <div>
+            <h3>ТЕПЛО</h3>
+            <p>Menu</p>
+          </div>
+          <div class="menu-discount">Mastercard · -10%</div>
+        </div>
+        <div class="menu-columns">
+          <div class="menu-column">
+            <div class="menu-section-head"><h4>NONUSHTA</h4><span>8:00 — 18:00</span></div>
+            <div class="dish"><div><b>“Teplo” maxsus nonushtasi</b><small>Eggs, trout, guacamole, tartine, pesto tomato.</small></div><span>137 500</span></div>
+            <div class="dish"><div><b>Tostli shakshuka</b><small>Tomatoes, peppers, tartine bread and poached egg.</small></div><span>115 500</span></div>
+            <div class="dish"><div><b>Fransuzcha nonushta</b><small>Croissant, omelet, turkey, cherry tomatoes.</small></div><span>137 500</span></div>
+            <div class="poster-card">
+              <strong>SHIRIN NONUSHTA</strong>
+              <em>sweet morning</em>
+              <ul>
+                <li>Quymoqlar</li>
+                <li>Sirniklar</li>
+                <li>Organic granola</li>
+              </ul>
+            </div>
+          </div>
+          <div class="menu-column menu-column--featured">
+            <div class="menu-section-head"><h4>ASOSIY TAOMLAR</h4><span>12:00 — 23:00</span></div>
+            <div class="dish"><div><b>Tovuq shnitsel</b><small>Chicken schnitzel, apple, parmesan, ruccola.</small></div><span>121 000</span></div>
+            <div class="dish"><div><b>Marmar mol go‘shtidan burger</b><small>Mushroom sauce, cheddar, fries.</small></div><span>159 500</span></div>
+            <div class="dish"><div><b>Losos steyki</b><small>Salmon steak with vegetables.</small></div><span>275 000</span></div>
+            <div class="icon-row" aria-label="Teplo values">
+              <span>🌿<small>Fresh</small></span>
+              <span>👨‍🍳<small>Made with care</small></span>
+              <span>☕<small>Coffee</small></span>
+              <span>👨‍👩‍👧<small>For family</small></span>
+            </div>
+          </div>
+          <div class="menu-column">
+            <div class="menu-section-head"><h4>BAR MENU</h4><span>8:00 — 00:00</span></div>
+            <div class="dish"><div><b>Latte</b><small>Classic milk coffee.</small></div><span>38 500</span></div>
+            <div class="dish"><div><b>Raf Lavanda</b><small>Author coffee drink.</small></div><span>49 500</span></div>
+            <div class="dish"><div><b>Espresso tonik</b><small>Refreshing coffee tonic.</small></div><span>66 000</span></div>
+            <div class="qr-card">
+              <div class="fake-qr"></div>
+              <div><b>Full menu</b><small>Open digital menu in Telegram or Instagram.</small></div>
+            </div>
+          </div>
+        </div>
+        <div class="menu-foot">
+          <span>Abdulla Qodiriy ko‘chasi, 39</span>
+          <span>+998 77 418 88 86</span>
+          <span>@teplo.tashkent</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="feature-strip section" id="corners">
+      <div class="feature-copy reveal">
+        <span class="kicker">New website feature</span>
+        <h2>Find your corner.</h2>
+        <p>Instead of a simple gallery, visitors choose the mood they need: window seat, quiet work corner, family table, terrace or cinema area.</p>
+        <a href="#reserve" class="btn btn-dark">Choose a corner</a>
+      </div>
+      <div class="corner-board reveal">
+        <button><span>01</span>Window seat<small>morning light</small></button>
+        <button><span>02</span>Quiet corner<small>work & reading</small></button>
+        <button><span>03</span>Family table<small>comfortable & open</small></button>
+        <button><span>04</span>Cinema area<small>evening events</small></button>
+      </div>
+    </section>
+
+    <section class="events section" id="events">
+      <div class="section-title reveal">
+        <span class="kicker">Events</span>
+        <h2>Evenings with a reason to stay.</h2>
+      </div>
+      <div class="events-grid">
+        <article class="event-card reveal">
+          <span class="event-date">FRI · 20:00</span>
+          <h3>Cinema evening</h3>
+          <p>A cozy film night with desserts, coffee and wine.</p>
+          <a href="#reserve">Reserve →</a>
+        </article>
+        <article class="event-card reveal">
+          <span class="event-date">SAT · 19:00</span>
+          <h3>Wine & dessert</h3>
+          <p>Pairing menu for a slow evening with friends.</p>
+          <a href="#reserve">Book table →</a>
+        </article>
+        <article class="event-card reveal">
+          <span class="event-date">SUN · 11:00</span>
+          <h3>Family brunch</h3>
+          <p>Soft morning, kids friendly tables and warm breakfast.</p>
+          <a href="#reserve">Plan visit →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery-band" aria-label="Teplo atmosphere gallery">
+      <img src="assets/instagram-grid-1.png" alt="Teplo Instagram atmosphere collage" />
+      <div class="gallery-overlay">
+        <span class="kicker">Atmosphere</span>
+        <h2>People, food, light, moments.</h2>
+      </div>
+    </section>
+
+    <section class="reserve section" id="reserve">
+      <div class="reserve-card menu-paper reveal">
+        <div class="reserve-copy">
+          <span class="kicker">Reservation</span>
+          <h2>Save your warm moment.</h2>
+          <p>Version 1: front-end form. Version 2: Telegram notification, admin panel and table availability.</p>
+        </div>
+        <form class="reserve-form">
+          <label>Name<input type="text" placeholder="Sunnat" /></label>
+          <label>Phone<input type="tel" placeholder="+998" /></label>
+          <label>Date<input type="date" /></label>
+          <label>Time<input type="time" /></label>
+          <label>Guests<input type="number" min="1" placeholder="2" /></label>
+          <label>Occasion<select><option>Breakfast</option><option>Business meeting</option><option>Date night</option><option>Cinema evening</option><option>Family brunch</option></select></label>
+          <label class="full">Comment<textarea placeholder="Window seat if possible..."></textarea></label>
+          <button type="button" class="btn btn-dark full">Send reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit-layout">
+        <div class="visit-info reveal">
+          <span class="kicker">Visit</span>
+          <h2>Abdulla Qodiriy ko‘chasi, 39</h2>
+          <p>Yunusabad district, Tashkent, Uzbekistan</p>
+          <ul>
+            <li><b>Open:</b> 8:00 — 00:00</li>
+            <li><b>Phone:</b> +998 77 418 88 86</li>
+            <li><b>Instagram:</b> @teplo.tashkent</li>
+            <li><b>Telegram:</b> t.me/teplo_tashkent</li>
+          </ul>
+          <a class="btn btn-line" target="_blank" href="https://yandex.ru/maps/org/teplo/125599787204">Open Yandex Maps</a>
+        </div>
+        <div class="map-card reveal">
+          <div class="map-pin">ТЕПЛО</div>
+          <div class="streets"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-logo">ТЕПЛО</div>
+    <p>Concept website design inspired by Teplo's real printed menu, Instagram atmosphere and warm café positioning.</p>
+    <div class="footer-links"><a href="#menu">Menu</a><a href="#events">Events</a><a href="#reserve">Reserve</a></div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
